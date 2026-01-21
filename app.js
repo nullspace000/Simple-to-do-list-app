@@ -21,20 +21,32 @@ addButton.addEventListener("click", function (itemCounter) {
   //Assign text from inputField to the new list item
   //newListItem.textContent = itemCounter + ' ' + inputField.value; 
 
-  //Create edit li button
+  //Create Edit li button
   const editButton = document.createElement("button");
   editButton.textContent = "Edit";
   //Edit Button Behaviour
   editButton.addEventListener("click", function (){
     console.log("this button will create a pop out to edit the text of its list item")
+    // If we're currntly toDateString();
+    if (editButton.textContent === "Save") {
+    textSpan.textContent = inputField.value;
+    inputField.value = "";
+    editButton.textContent = "Edit";
+    return;
+  }
+
+  // Start editing
+  inputField.value = textSpan.textContent;
+  editButton.textContent = "Save"; 
   })
 
-  //Create delete li button
+  //Create Delete li button
   const deleteButton = document.createElement("button");
   deleteButton.textContent = "Delete";
   // Delete Button Behaviour
   deleteButton.addEventListener("click", function (){
-    console.log("this button will delete its li element")
+    const listItem = deleteButton.parentElement;
+    listItem.remove();
   })
 
   // Place the input text and the buttons inside the newListItem
