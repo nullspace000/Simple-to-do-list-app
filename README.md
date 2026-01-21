@@ -11,7 +11,7 @@ Desarrollar una página web empresarial utilizando los fundamentos de HTML y CSS
 
 ### Demo
 
-![App Screenshot](./screenshot.png)
+![App Screenshot](./demo-screenshot.png)
 
 ### How to Run
 
