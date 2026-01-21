@@ -13,7 +13,7 @@ const agregarButton = document.getElementById("agregar-button");
 let itemCounter = 0;
 
 // "Agregar Tarea" function
-agregarButton.addEventListener("click", function () {
+agregarButton.addEventListener("click", function (itemCounter) {
 
   // Every time this button is pressed a new item is created.
   itemCounter++;
@@ -21,9 +21,26 @@ agregarButton.addEventListener("click", function () {
   // Create li element
   const newListItem = document.createElement("li");
 
+  // Create span for the input text
+  const textSpan = document.createElement("span");
+  textSpan.textContent = itemCounter + " " + inputField.value;
+
   //Assign text from inputField to the new list item
-  //console.log(inputField.value);
-  newListItem.textContent = itemCounter + ' ' + inputField.value; 
+  //newListItem.textContent = itemCounter + ' ' + inputField.value; 
+
+  //Create edit li button
+  const editButton = document.createElement("button");
+  editButton.textContent = "edit";
+
+  //Edit Button Behaviour
+  editButton.addEventListener("click", function (){
+    console.log("thi button will create a pop out to edit the text of its list item")
+  })
+
+  // Place the input text and the buttons inside the newListItem
+  newListItem.appendChild(editButton);
+  newListItem.appendChild(textSpan);
+  //newListItem.appendChild(deleteButton);
 
   // Append new list item to uList
   uList.appendChild(newListItem);
