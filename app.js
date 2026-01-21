@@ -5,57 +5,90 @@ const uList = document.getElementById("list");
 // "Agregar Tarea" Button element
 const addButton = document.getElementById("add-button");
 
-//*******
-// Create and add elements too uList
-//*******
+// ==========================
+// LOCAL STORAGE FUNCTIONS
+// ==========================
 
-// "Agregar Tarea" function
-addButton.addEventListener("click", function (itemCounter) {
+// Save all list items to localStorage
+function saveList() {
+  const items = [];
+  const spans = uList.querySelectorAll("li span");
+
+  spans.forEach(span => {
+    items.push(span.textContent);
+  });
+
+  localStorage.setItem("todoList", JSON.stringify(items));
+}
+
+// Load list from localStorage
+function loadList() {
+  const saved = localStorage.getItem("todoList");
+  if (!saved) return;
+
+  const items = JSON.parse(saved);
+  items.forEach(text => addListItem(text));
+}
+
+// ==========================
+// LIST ITEM CREATION
+// ==========================
+
+function addListItem(text) {
+  if (text.trim() === "") return;
+
   // Create li element
   const newListItem = document.createElement("li");
 
   // Create span for the input text
   const textSpan = document.createElement("span");
-  textSpan.textContent = inputField.value;
+  textSpan.textContent = text;
 
-  //Assign text from inputField to the new list item
-  //newListItem.textContent = itemCounter + ' ' + inputField.value; 
-
-  //Create Edit li button
+  // Create Edit button
   const editButton = document.createElement("button");
   editButton.textContent = "Edit";
-  //Edit Button Behaviour
-  editButton.addEventListener("click", function (){
-    console.log("this button will create a pop out to edit the text of its list item")
-    // If we're currntly toDateString();
+
+  editButton.addEventListener("click", function () {
     if (editButton.textContent === "Save") {
-    textSpan.textContent = inputField.value;
-    inputField.value = "";
-    editButton.textContent = "Edit";
-    return;
-  }
+      textSpan.textContent = inputField.value;
+      inputField.value = "";
+      editButton.textContent = "Edit";
+      saveList();
+      return;
+    }
 
-  // Start editing
-  inputField.value = textSpan.textContent;
-  editButton.textContent = "Save"; 
-  })
+    inputField.value = textSpan.textContent;
+    editButton.textContent = "Save";
+  });
 
-  //Create Delete li button
+  // Create Delete button
   const deleteButton = document.createElement("button");
   deleteButton.textContent = "Delete";
-  // Delete Button Behaviour
-  deleteButton.addEventListener("click", function (){
-    const listItem = deleteButton.parentElement;
-    listItem.remove();
-  })
 
-  // Place the input text and the buttons inside the newListItem
-  newListItem.appendChild(deleteButton);
-  newListItem.appendChild(editButton);
-  newListItem.appendChild(textSpan);
+  deleteButton.addEventListener("click", function () {
+    newListItem.remove();
+    saveList();
+  });
 
-  // Append new list item to uList
+  // Assemble li
+  newListItem.append(deleteButton, editButton, textSpan);
   uList.appendChild(newListItem);
-})
 
+  saveList();
+}
+
+// ==========================
+// ADD BUTTON
+// ==========================
+
+addButton.addEventListener("click", function () {
+  addListItem(inputField.value);
+  inputField.value = "";
+});
+
+// ==========================
+// INITIAL LOAD
+// ==========================
+
+loadList();
 
