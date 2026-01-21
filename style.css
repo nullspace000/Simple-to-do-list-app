@@ -1,12 +1,12 @@
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    background-color: #7CB7AF;
+    background-color: #80BC8F;
 }
 
 #app-container {
-  width: 30rem;
-  min-height: 20rem;
+  width: 25rem;
+  min-height: 18rem;
 
   background-color: white;
   border-radius: 1rem;
@@ -35,11 +35,19 @@ h2 {
 
 input {
   width: 15rem;
+  border-radius: 0.5rem;
+  border:solid 2px lightgray;
+  
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
 }
 
 button {
   color: white;
-  background-color: #E07C7E;
+  /*background-color: #E07C7E;*/
+  background-color: #A3BC7E;
 
   border: none;
   border-radius: 0.5rem;
