@@ -3,16 +3,14 @@ const inputField = document.getElementById("input-field");
 // Unordered list element
 const uList = document.getElementById("list");
 // "Agregar Tarea" Button element
-const agregarButton = document.getElementById("agregar-button");
+const addButton = document.getElementById("add-button");
 
 //*******
 // Create and add elements too uList
 //*******
 
 // "Agregar Tarea" function
-agregarButton.addEventListener("click", function (itemCounter) {
-  // Every time this button is pressed a new item is created.
-
+addButton.addEventListener("click", function (itemCounter) {
   // Create li element
   const newListItem = document.createElement("li");
 
@@ -25,7 +23,7 @@ agregarButton.addEventListener("click", function (itemCounter) {
 
   //Create edit li button
   const editButton = document.createElement("button");
-  editButton.textContent = "edit";
+  editButton.textContent = "Edit";
   //Edit Button Behaviour
   editButton.addEventListener("click", function (){
     console.log("this button will create a pop out to edit the text of its list item")
@@ -33,7 +31,7 @@ agregarButton.addEventListener("click", function (itemCounter) {
 
   //Create delete li button
   const deleteButton = document.createElement("button");
-  deleteButton.textContent = "delete";
+  deleteButton.textContent = "Delete";
   // Delete Button Behaviour
   deleteButton.addEventListener("click", function (){
     console.log("this button will delete its li element")

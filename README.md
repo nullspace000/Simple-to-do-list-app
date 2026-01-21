@@ -1,63 +1,51 @@
-# BLOQUE 1: REPLICAR DISEÑO
-Objetivo:
-Igualar el diseño modificando el HTML y CSS base, y subir a GitHub.
+# To do list app 
+### Objetivo
 
-Instrucciones:
-Paso 1: Configurar Git y GitHub
+Desarrollar una página web empresarial utilizando los fundamentos de HTML y CSS, para tener un diseño responsivo y adecuado para diferentes dispositivos; además de asegurar que tenga accesibilidad, buena experiencia de usuario (UX) y uso eficiente de herramientas y entornos de desarrollo.
 
-```
-# 1. Crear carpeta del proyecto
-mkdir portafolio-git
-cd portafolio-git
+### Purpose 
 
-# 2. Copiar archivos index.html y styles.css base
+- learning project
+- practice app
+- uni assignment
 
-# 3. Inicializar Git
-git init
+### Demo
 
-# 4. Crear .gitignore
-echo ".DS_Store" > .gitignore
+![App Screenshot](./screenshot.png)
 
-# 5. Hacer primer commit
-git add .
-git commit -m "Initial commit: Estructura base HTML y CSS"
+### How to Run
 
-# 6. Crear repositorio en GitHub (nombre: portafolio-git)
+1. Clone the repository
+2. Open `index.html` in your browser
 
-# 7. Conectar con GitHub
-git remote add origin https://github.com/tu-usuario/portafolio-git.git
-git branch -M main
-git push -u origin main
-```
+### Usage
 
-Paso 2: Modificar HTML
+1. Type a task into the input field
+2. Click the "Agregar tarea" button
+3. Click "Edit" to edit the text of the task
+4. Click "Delete" to remove a task
 
-- Cambiar el contenido para que coincida con la imagen generada
-- Agregar nombre del estudiante en lugar de "Mi Portafolio"
-- Actualizar textos de hero section
-- Agregar imágenes placeholder a las tarjetas de proyectos
-- Incluir iconos de redes sociales en footer
+### Tech used
 
-Paso 3: Modificar CSS
-Actualizar estilos para lograr:
-- Colores según la imagen generada
-- Gradientes en hero section
-- Sombras en tarjetas (box-shadow)
-- Botones con hover effects
-- Grid responsivo de 3 columnas en proyectos
-- Bordes redondeados (border-radius)
-- Espaciado mejorado
+- HTML
+- CSS
+- JavaScript
 
-Paso 4: Commits Frecuentes
+### Features
 
-```
-# Después de cada cambio importante:
-git add .
-git commit -m "Descripción del cambio"
-git push
-```
+- Add new tasks
+- Delete tasks
+- Edit task
+- Tasks displayed in a list
 
-Entregable Bloque 1:
-- Sitio que se vea igual o muy similar a la imagen generada
-- Mínimo 5 commits documentados
-- Repositorio público en GitHub con URL
+### Future Improvements
+
+- Mark tasks as completed
+- Store tasks using localStorage
+- Edit existing tasks
+- Improve mobile layout
+
+## Author
+
+Created by Diego Couto
+
