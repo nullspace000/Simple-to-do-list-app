@@ -21,9 +21,12 @@ Desarrollar una página web empresarial utilizando los fundamentos de HTML y CSS
 ### Usage
 
 1. Type a task into the input field
-2. Click the "Agregar tarea" button
+2. Click the "add task" button
 3. Click "Edit" to edit the text of the task
-4. Click "Delete" to remove a task
+    - The text will appear in the input box.
+    - Edit the text in the input box.
+    - Click the save button next to the task you are editing.
+4. Click "Delete" to remove a task from the list
 
 ### Tech used
 
