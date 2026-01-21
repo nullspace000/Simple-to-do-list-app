@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #7CB7AF;
+}
+
+#app-container {
+  width: 30rem;
+  min-height: 20rem;
+
+  background-color: white;
+  border-radius: 1rem;
+
+  padding-top: 0.1rem;
+  padding-bottom: 1rem;
+  padding-left: 2rem;
+  padding-right: 0.5rem;
+
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1rem;
+}
+
+h2 {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#input-add-div {
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+input {
+  width: 15rem;
+}
+
+button {
+  color: white;
+  background-color: #E07C7E;
+
+  border: none;
+  border-radius: 0.5rem;
+
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  padding-top: 0.2rem;
+  padding-bottom: 0.2rem;
+
+  margin-left: 0rem;
+  margin-right: 0.3rem;
+}
