@@ -36,6 +36,7 @@ Desarrollar una página web empresarial utilizando los fundamentos de HTML y CSS
 
 ### Features
 
+- Local storabe on your browser
 - Add new tasks
 - Delete tasks
 - Edit task
